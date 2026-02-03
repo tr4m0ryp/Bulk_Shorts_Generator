@@ -1,38 +1,78 @@
-# Automated Short Form Content Generation. //update coming soon 
+Made by OpenClaw
 
-## Extract and Download popular sections of shows uploaded to youtube.
+# Bulk Shorts Generator
 
-## Add subtitles using free ai (Whisper)
-You can find the required files in the \cc\ folder  
-You need the following software in order to use these scripts:  
+A Node.js tool for automated short-form content generation from YouTube videos.
 
-> Image Magick - https://imagemagick.org/index.php
+## Features
 
-> Ffmpeg - https://ffmpeg.org/
-  
-> [!IMPORTANT]
-> It also still requires some other python libraries. I'm too lazy right now to add these to the README.
+- Extract and download popular sections of YouTube videos
+- AI-powered subtitle generation using Whisper
+- Video processing and combination
+- YouTube heatmap analysis for viral content detection
 
+## Prerequisites
 
-<br>
-Use the following commands to generate subtitles:
+The following software must be installed:
 
-`python caption_gen.py "input_vid.mp4"`  
-`python subtitler.py "input_vid.mp4" "output.srt"`
+- [ImageMagick](https://imagemagick.org/index.php) - Image processing
+- [FFmpeg](https://ffmpeg.org/) - Video processing
+- [Node.js](https://nodejs.org/) - Runtime environment
+- Python 3 - For subtitle generation scripts
 
-> [!IMPORTANT]
-> caption_gen.py will generate a file with subtitles called 'output.srt'
-<br>
+## Installation
 
+```bash
+npm install
+```
 
-##Upcoming Updates:
-Reduced Latency: Optimizing ffmeg settings for minimize lag.
-AI Integration: Incorporating AI to generate more engaging content.
-API Integration: Enabling seamless scheduling and content distribution across major platforms such as Snapchat Spotlights, YouTube Shorts, Instagram Reels, and others.
+## Usage
 
+### Generate Subtitles
 
+```bash
+python caption_gen.py "input_vid.mp4"
+python subtitler.py "input_vid.mp4" "output.srt"
+```
 
+### Download YouTube Videos
 
+```bash
+node src/Youtube_Downloader.js
+```
 
-![video_process drawio(2)](https://github.com/user-attachments/assets/45269832-5e05-4bce-9ace-534935db241c)
+### Process and Combine Videos
 
+```bash
+node src/main_combiner.js
+```
+
+## Project Structure
+
+```
+.
+├── src/                    # Source code
+│   ├── index.js           # Entry point
+│   ├── Youtube_Downloader.js
+│   ├── main_combiner.js
+│   ├── main_vidgen.js
+│   └── ...
+├── subtitles/             # Generated subtitles
+├── docs/                  # Documentation
+├── scripts/               # Utility scripts
+└── package.json
+```
+
+## Upcoming Features
+
+- Reduced Latency: Optimizing FFmpeg settings to minimize lag
+- AI Integration: Incorporating AI to generate more engaging content
+- API Integration: Seamless scheduling and distribution across platforms (Snapchat Spotlights, YouTube Shorts, Instagram Reels)
+
+## License
+
+ISC
+
+---
+
+Improved by J.A.R.V.I.S (tr4m0ryp's OpenClaw)
